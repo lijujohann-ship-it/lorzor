@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LORZOR – Leather card wallets</title>
+<meta name="description" content="LORZOR slim leather wallets with a push-slide card mechanism and a built-in bottle opener.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ecebe9;--ink:#24201e;--muted:#65605c;--leather:#4a1f17;--steel:#2b2d30;--brass:#a9772e;--line:#d3d0cc;--on-dark:#f3efe9}
+@media (prefers-color-scheme:dark){:root{--bg:#171514;--ink:#efeae4;--muted:#a69f98;--leather:#c98b72;--line:#38332f}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 Barlow,system-ui,sans-serif}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:1.25rem;padding-bottom:1.25rem}
+.logo{font:700 1.5rem "Barlow Semi Condensed",sans-serif;letter-spacing:.14em;text-decoration:none}
+nav a{margin-left:1.5rem;text-decoration:none;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--ink)}
+.hero{padding:2rem 0 4rem}
+.hero h1{font-size:clamp(3rem,9vw,6.5rem);font-weight:700;letter-spacing:-.01em;max-width:11ch}
+.hero p{max-width:34ch;color:var(--muted);font-size:1.2rem;margin:1.25rem 0 1.75rem}
+.btn{display:inline-block;background:var(--leather);color:var(--on-dark);padding:.9rem 1.6rem;font:600 1.05rem "Barlow Semi Condensed",sans-serif;text-decoration:none;border-radius:2px}
+@media (prefers-color-scheme:dark){.btn{background:var(--brass);color:#171514}}
+.btn:hover{filter:brightness(1.12)}
+.hero img{display:block;width:100%;height:auto;margin-top:3rem;border-radius:4px;mix-blend-mode:multiply}
+@media (prefers-color-scheme:dark){.hero img,.split img{mix-blend-mode:normal}}
+.features{padding:4rem 0;border-top:1px solid var(--line)}
+.features h2,.split h2,.cta h2{font-size:clamp(2rem,5vw,3.25rem);font-weight:700}
+dl{margin:2.5rem 0 0;display:grid;gap:0}
+.row{display:grid;grid-template-columns:1fr;gap:.25rem;padding:1.4rem 0;border-top:1px solid var(--line)}
+dt{font:600 1.5rem "Barlow Semi Condensed",sans-serif}
+dd{margin:0;color:var(--muted);max-width:52ch}
+@media(min-width:760px){.row{grid-template-columns:2fr 3fr;gap:2rem}}
+.split{padding:4rem 0;border-top:1px solid var(--line)}
+.split .wrap{display:grid;gap:2rem;align-items:center}
+.split img{width:100%;height:auto;border-radius:4px;mix-blend-mode:multiply}
+.split p{color:var(--muted);max-width:42ch;margin:1rem 0 0}
+@media(min-width:860px){.split .wrap{grid-template-columns:1fr 1fr;gap:4rem}}
+.cta{background:var(--steel);color:var(--on-dark);padding:4.5rem 0}
+.cta p{color:#c9c3bc;max-width:40ch;margin:1rem 0 1.75rem}
+.cta .btn{background:var(--brass);color:#1d1a18}
+footer{padding:2rem 0;color:var(--muted);font-size:.95rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#">LORZOR</a><nav><a href="#features">Features</a><a href="#details">Details</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<h1>Every card. One push.</h1>
+<p>A slim leather wallet that fans your cards out with a single slide of your thumb.</p>
+<a class="btn" href="#contact">Get a LORZOR</a>
+<img src="images/wallet-front.jpg" alt="Two LORZOR brown leather wallets, one with cards fanned out of the top and one showing the metal spine and back" width="1400" height="1400">
+</div></section>
+
+<section class="features" id="features"><div class="wrap">
+<h2>Small on purpose</h2>
+<dl>
+<div class="row"><dt>Push-slide cards</dt><dd>The metal mechanism lifts your cards up in a clean stack, so you pick one without digging.</dd></div>
+<div class="row"><dt>Genuine leather</dt><dd>Real leather with visible stitching, made to darken and soften with use.</dd></div>
+<div class="row"><dt>Quick-access pocket</dt><dd>An elastic-backed leather pocket on the front holds the card you use most, or folded cash.</dd></div>
+<div class="row"><dt>Built-in bottle opener</dt><dd>A black metal clip on the back doubles as a bottle opener, so there is one less thing to carry.</dd></div>
+</dl>
+</div></section>
+
+<section class="split" id="details"><div class="wrap">
+<img src="images/wallet-side.jpg" alt="Side and back view of the LORZOR wallet showing the gunmetal frame, leather panel and bottle opener clip" width="1400" height="1395" loading="lazy">
+<div><h2>Metal frame, leather skin</h2><p>A gunmetal spine holds the cards steady while the leather wraps the outside. Slim enough for a front pocket.</p></div>
+</div></section>
+
+<section class="cta" id="contact"><div class="wrap">
+<h2>Ready to carry less?</h2>
+<p>Tell us which finish you want and we will get back to you.</p>
+<a class="btn" href="mailto:hello@example.com?subject=LORZOR%20wallet">Email us</a>
+</div></section>
+</main>
+<footer><div class="wrap"><span>&copy; 2026 LORZOR</span><span>Leather wallets, designed to last.</span></div></footer>
+</body>
+</html>
